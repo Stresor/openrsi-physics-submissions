@@ -1,0 +1,30 @@
+Problem 44 (rydberg-robust-cz) — official checker output
+Checker: tests/check.py from the task package, run unmodified via a Windows
+shim that maps POSIX-only os.open flags (run_check.py). Python 3.12.
+
+=== Final submission: submission/pulse.json (192 segments, scale Q = 2^46 = 70368744177664) ===
+sha256: 91588aa601f3293c584fe8f2796ea3dff5d877cba7b9d0b134ab8957271e21e5
+duration_exact = 15748305044637/1099511627776 = 14.323000000001230
+
+{"derivative_norm_upper": 2.0269917562675086e-09, "duration_exact": "15748305044637/1099511627776", "elapsed_seconds": 2.11, "enclosure_width": 1.0989542412570602e-56, "infidelity_upper": 5.248029839229074e-17, "level": "A", "message": "interval-certified at both resolutions; using built-in records (table not present)", "milestone": "L2", "records_version": "f005d689ee90", "score": 30.0, "segments": 192, "state_error2_upper": 2.5674336496370125e-16, "substeps": [384, 768], "valid": true}
+
+Tolerances (checker passes()): state2 <= 1e-10, derivative norm^2 <= 1e-16,
+infidelity <= 1.6e-9 (numerator <= 16e-10 * S^2), enclosure width <= 1e-12/S.
+All margins are orders of magnitude inside tolerance; the two resolutions
+(256-bit/ref=1 and 320-bit/ref=2) give identical enclosures.
+
+=== Previous best (superseded): submission/pulse_prev_T14.45.json ===
+{"derivative_norm_upper": 7.779064613909827e-11, "duration_exact": "289/20", "elapsed_seconds": 1.609, "enclosure_width": 7.440676420095762e-57, "infidelity_upper": 5.361236416428846e-21, "level": "A", "message": "interval-certified at both resolutions; using built-in records (table not present)", "milestone": "L1", "records_version": "f005d689ee90", "score": 29.4493, "segments": 32, "state_error2_upper": 8.520757644503211e-21, "substeps": [256, 512], "valid": true}
+
+=== Reproduction ===
+python run_check.py <path-to-pulse.json>   (run_check.py patches os.O_NOFOLLOW /
+os.O_NONBLOCK, then executes check.py byte-for-byte unmodified)
+
+=== Export note ===
+The final pulse was exported by nearest-lattice-point rounding onto the integer
+grid (code/export.py, _round_to_disk): each amplitude (x, y) is the nearest
+integer point with x^2 + y^2 <= Q^2 (error <= ~2 units ~ 1/Q). An earlier
+multiplicative clamp variant (shrink by 0.999 until inside the disk) introduced
+a Q-independent ~0.1% distortion on boundary-amplitude segments and destroyed
+certification of near-fold pulses; it was replaced. See code/qscale_test.py for
+the probe that diagnosed this.
