@@ -1,0 +1,16 @@
+{
+ "n": 14,
+ "E": "387/1000",
+ "reps": 196,
+ "codes": 6272,
+ "origins_total": 2812385772,
+ "certified": 2812385772,
+ "direct": 2812385772,
+ "rechecked": 0,
+ "band_total": 0,
+ "D_le_0_total": 0,
+ "genuine_exceptions": [],
+ "golay_exempt": 0,
+ "worst_margin_min": 0.34680034553625927,
+ "worst_Dv_min": 0.17253414341954518
+}
