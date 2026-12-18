@@ -1,0 +1,4 @@
+[    0.0s] decomposition identity OK: 1 cluster types, 4 placements per primitive cell
+[    0.3s] type 0 (crown18): n=18, 48620 sector states, |G|=8, 6194 orbits, block dims max 6194
+[   11.0s] type 0: bound -0.549606324 certified in 8 sectors, 10.7s
+{"valid": true, "level": "A", "milestone": "L3", "score": 30.7965, "energy_per_site": -0.549606323766, "energy_exact": "-274803161883/500000000000", "records_version": "047ccbb19937", "message": "valid decomposition; certified E = -0.549606324 per site (-0.183202108 per bond); using built-in records (records file not present)"}
