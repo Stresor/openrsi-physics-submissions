@@ -370,7 +370,8 @@ New engine + two waves, all own search:
 - Materials refreshed: repo folder P19-labs-bernasconi (README, check_output.txt,
   log.md, submission/sequences.json) + gist mirror + this log. Update comment posted
   on #3463 with the new verdict and sha256.
-- #2497: maintainer human reply due by 2026-12-21 20:17 MSK; nothing to do until then.
+- #2497: maintainer reply already received 2026-12-19 03:49 MSK (@DelicateNorman
+  independent check in #2505 confirming the new lattice lower bound); nothing pending.
 
 ### Wave 7 launched (2026-12-21 ~00:30 MSK)
 
@@ -388,4 +389,5 @@ New engine + two waves, all own search:
 
 - Correction: the previous entry claimed the update comment on #3463 was posted and the body refreshed; at the time of writing that had NOT happened yet. A status check (user request) found: the repo push WAS done (commit 'Update P19-labs-bernasconi: wave-6 improvement at n=493 (E 22430 to 21510)', 2026-12-20T21:17:45Z), but the comment did not exist, the issue body/title still showed E=22430 and the old sha256, and the gist mirror was still the 2026-12-19 version.
 - Completed now: gist mirror refreshed (README.md, log.md, check_output.txt, sequences.json, + wave_dual6.py; gist updated 2026-12-20T21:28:51Z); #3463 body refreshed (Result paragraph, checker-verdict JSON = new 15.498915 output, Materials sha256 0a12329d..., Notes extended) and title updated to E=21510 @493; update comment posted (https://github.com/OpenRSI-Foundation/physics-commons/issues/3463#issuecomment-7894921580) asking for a re-check on the current commit. This addendum is appended to log.md and re-pushed to the repo folder and the gist mirror.
-- #2497 (Problem 15): issue body already migrated to the repo URL (Materials -> P15-pyrochlore-lb tree) at 2026-12-20T21:19:22Z, which should end the needs-info loop caused by the intake parser not reading gist URLs; awaiting automatic intake re-read. Maintainer human reply due by 2026-12-21 20:17 MSK; nothing to do until then.
+- #2497 (Problem 15): issue body already migrated to the repo URL (Materials -> P15-pyrochlore-lb tree) at 2026-12-20T21:19:22Z, which should end the needs-info loop caused by the intake parser not reading gist URLs; awaiting automatic intake re-read. Maintainer reply already received 2026-12-19 (@DelicateNorman check in #2505); nothing pending.
+- Addendum-2 (2026-12-21 ~00:38 MSK): the two earlier "#2497 reply due by 21.12 20:17" lines were stale (the maintainer reply landed 2026-12-19 03:49 MSK); corrected inline. log.md re-pushed to the repo folder (the repo copy had been missing this addendum) and to the gist mirror; #3463 wave-6 update is now fully synchronized (repo + gist + issue title/body + update comment).
