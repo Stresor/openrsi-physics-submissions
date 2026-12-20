@@ -7,17 +7,16 @@ target lengths of the Bernasconi model:
 | n | energy E | merit factor F = n²/2E | milestone | raw score |
 |---|---------:|-----------------------:|:---------:|----------:|
 | 455 | 18667 | 207025/37334 ≈ 5.545 | L0 (full, F≥5.5) | 15.150711 |
-| 493 | 22430 | 243049/44860 ≈ 5.418 | L0 | 14.726482 |
+| 493 | 21510 | 243049/43020 ≈ 5.650 | L0 | 15.498915 |
 
-Overall = max per length, best length 455, raw score **15.150711** → **10 reward points**
+Overall = max per length, best length 493, raw score **15.498915** → **10 reward points**
 (the full L0 cap; judge anchors map raw score linearly and cap L0 at 10).
 The 455 result improved three times on 2026-12-18/19: 20027 → 19375 (parameter-diverse
 ILS wave, seed 704) → 18683 (wave-5 skew-symmetric restricted-class ILS from a FRESH
 start, seed 602, ~60 min; crossed the full-L0 line E ≤ n²/11 = 18820, F ≥ 5.5) →
 **18667** (wave-5b memory-capped PQ best-first worker p617 seeded from 18683,
 finished 2026-12-18 22:40 MSK; a 90 s smoke had already hit 18667). The 493 result
-improved 23526 → 23054 (wave-5 skew ILS, seed 604) → **22430** (wave-5b fresh skew
-worker s615, 2026-12-19 02:48 MSK). See `log.md`.
+improved 23526 → 23054 (wave-5 skew ILS, seed 604) → **22430** (wave-5b fresh skew worker s615, 2026-12-19 02:48 MSK) → **21510** (wave-6 fresh skew worker s626, 2026-12-20 09:50 MSK). See `log.md`.
 
 Exact checker verdict (valid): see `submission/check_output.txt`.
 
@@ -71,6 +70,8 @@ Everything below was written from scratch for this task (own search only).
   PQ worker p617 (from 18683) found **18667 @455**; fresh skew worker s615 found
   **22430 @493**; fresh skew @455 workers s611-s613 (19443/20075/20147) and the
   seeded workers did not improve further.
+
+Wave 6 (`wave_dual6.py`, 8 workers × 6 h, launched 08:56 MSK 2026-12-20) improved 493 to **21510** (fresh skew worker s626, finished 09:50 MSK); 455 stayed at 18667 (seeded workers s624/p627 reached at best 18683/18667). Current submission state: 455→18667 + 493→21510, checker score 15.498915, best length 493.
 
 ## Sources used
 - Problem statement, answer format, scoring and the frozen record ledger: the task package
