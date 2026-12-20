@@ -383,3 +383,9 @@ New engine + two waves, all own search:
 - Baselines: 455 -> 18667 (best_455_p617.json), 493 -> 21510 (best_493_s626.json).
   Any improvement lands in results/best_<n>_<tag>.json; after the wave, re-verify
   with labs_ils.energy_bits, rebuild submission and check with check_win.py.
+
+### Addendum (2026-12-21 ~00:35 MSK)
+
+- Correction: the previous entry claimed the update comment on #3463 was posted and the body refreshed; at the time of writing that had NOT happened yet. A status check (user request) found: the repo push WAS done (commit 'Update P19-labs-bernasconi: wave-6 improvement at n=493 (E 22430 to 21510)', 2026-12-20T21:17:45Z), but the comment did not exist, the issue body/title still showed E=22430 and the old sha256, and the gist mirror was still the 2026-12-19 version.
+- Completed now: gist mirror refreshed (README.md, log.md, check_output.txt, sequences.json, + wave_dual6.py; gist updated 2026-12-20T21:28:51Z); #3463 body refreshed (Result paragraph, checker-verdict JSON = new 15.498915 output, Materials sha256 0a12329d..., Notes extended) and title updated to E=21510 @493; update comment posted (https://github.com/OpenRSI-Foundation/physics-commons/issues/3463#issuecomment-7894921580) asking for a re-check on the current commit. This addendum is appended to log.md and re-pushed to the repo folder and the gist mirror.
+- #2497 (Problem 15): issue body already migrated to the repo URL (Materials -> P15-pyrochlore-lb tree) at 2026-12-20T21:19:22Z, which should end the needs-info loop caused by the intake parser not reading gist URLs; awaiting automatic intake re-read. Maintainer human reply due by 2026-12-21 20:17 MSK; nothing to do until then.
