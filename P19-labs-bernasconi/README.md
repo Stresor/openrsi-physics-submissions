@@ -117,4 +117,4 @@ python code/labs_ils.py --length 455 --seed 1 --seconds 600 --outdir results --t
     (2-flip optimality verification).
   - campaign drivers: `campaign.py`, `campaign2.py`, `campaign_lns.py`,
     `restart_lns.py`, `wave_full2.py`, `wave_vnd4.py`, `wave_dual5.py`,
-    `wave_dual5b.py`.
+    `wave_dual5b.py`, `wave_dual6.py`.
