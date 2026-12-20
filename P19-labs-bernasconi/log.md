@@ -371,3 +371,15 @@ New engine + two waves, all own search:
   log.md, submission/sequences.json) + gist mirror + this log. Update comment posted
   on #3463 with the new verdict and sha256.
 - #2497: maintainer human reply due by 2026-12-21 20:17 MSK; nothing to do until then.
+
+### Wave 7 launched (2026-12-21 ~00:30 MSK)
+
+- Machine idle after wave 6; wave 7 = wave_dual7.py, 21600 s (6 h, ends ~06:30 MSK),
+  launcher pid 1744, 8 workers verified alive:
+  * 3 fresh skew @455 (s631/s632/s633, revert 300/600/200)
+  * 1 skew @455 seeded from own best 18667 (s634)
+  * 1 skew @493 seeded from own best 21510 (s635) + 1 fresh skew @493 (s636)
+  * 2 memory-capped PQ from own bests (p637 @455, p638 @493)
+- Baselines: 455 -> 18667 (best_455_p617.json), 493 -> 21510 (best_493_s626.json).
+  Any improvement lands in results/best_<n>_<tag>.json; after the wave, re-verify
+  with labs_ils.energy_bits, rebuild submission and check with check_win.py.
