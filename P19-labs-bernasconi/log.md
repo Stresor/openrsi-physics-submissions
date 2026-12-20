@@ -285,3 +285,89 @@ New engine + two waves, all own search:
   independently confirmed by @DelicateNorman in #2505, maintainer acked the Materials
   question (reply promised within 3 days); L4 exploration closed (l4_report.md:
   crown extensions cannot reach -0.530).
+
+### Posting (2026-12-19, ~11:45 MSK)
+
+- 11:36 MSK — Human approved posting ("Yes, post it"; contributor line Alexey Zapolnov
+  confirmed, consent boxes ticked, Contributor Terms noted).
+- Created public gist https://gist.github.com/Stresor/51de89d91e3b666b922a4053a45d1e22
+  (23 files: sequences.json, check_output.txt, log.md, README.md, all engines,
+  campaign/wave drivers, build_submission.py, make_check_win.py, check_win.py,
+  test_full2.py).
+- Posted solution issue https://github.com/OpenRSI-Foundation/physics-commons/issues/3463
+  (Claim: partial result; Materials as bare-URL '### Materials' block — the format that
+  passed intake on #2497; sequences.json sha256 6d5a9769fd2a9eafc8d391624858c7916d6932988b6d2120cf245f8ac792a964).
+- Awaiting intake re-read (~1 h automatic first reply) and the judge's checker run.
+
+### Intake fix for #3463 (2026-12-19 ~12:50 MSK)
+- Intake auto-reply on #3463 flagged 'Materials' as unreadable: the body used a
+  '### Materials' heading + bare URL, which this intake does not parse.
+- Compared with #2497 (passed intake): its Materials field is a single line
+  'Materials: <URL>'. Edited #3463 body via API (gh, account Stresor) to the same
+  single-line format: 'Materials: https://gist.github.com/Stresor/51de89d91e3b666b922a4053a45d1e22'.
+  PATCH confirmed (updated_at 2026-12-19T09:45:41Z); body re-read and verified.
+- Intake re-reads the issue automatically; next automatic reply expected within ~1 h.
+
+### Intake fix #2, Materials -> repo folder (2026-12-20 ~07:30 MSK)
+- Overnight check: intake posted a SECOND 'Materials could not be read' flag on #3463
+  (2026-12-19T10:13:31Z) — AFTER the 09:45Z single-line-format edit. So both tested
+  formats ('### Materials' heading, single-line 'Materials:') failed with the GIST URL.
+- Comparison: #2653 (passed intake, checker-passed label) uses '### Materials' heading +
+  bare GITHUB REPO TREE URL; #2497 (stuck on needs-info for 2 days) points at a gist.
+  Working hypothesis: the intake parser cannot read gist.github.com URLs at all.
+- Action: mirrored all materials into the submissions repo as
+  Stresor/openrsi-physics-submissions/tree/main/P19-labs-bernasconi
+  (README.md, check_output.txt [FINAL verdict 18667/22430], log.md,
+  submission/sequences.json sha256 6d5a9769..., code/ = 19 engine scripts).
+  NOTE: local submission/check_output.txt was STALE (18683/23054 wave-5 verdict);
+  the gist copy (18667/22430) is the correct one and was used.
+  NOTE: first README upload was mojibake (PS 5.1 read UTF-8 as ANSI); re-uploaded clean.
+- Re-edited #3463 body (2026-12-20T04:25:39Z) to the #2653 template: '### Materials' +
+  repo tree URL (+ sha256 parenthetical), gist demoted to a Notes mirror line, added
+  '### Confirmation' (CC BY 4.0 + no-invented-references boxes) and the 5-field
+  contributor line. Verified live: clean UTF-8, correct structure.
+- Awaiting automatic intake re-read (normally <= 1 h). #2497: maintainer human reply
+  promised within 3 days of 2026-12-18T20:17Z -> due by 2026-12-21T20:17Z; nothing to do.
+
+### Intake resolved + checker verdict (2026-12-20 ~08:45 MSK check)
+
+- Repo migration worked: intake acked #3463 at 07:35 MSK (downloaded commit
+  efb37269febd, folder P19-labs-bernasconi) and posted the automatic verdict at
+  08:16 MSK: {"valid": true, "level": "A", "milestone": "L0", "score": 15.150711}
+  ("exact finite energy upper bound verified"). Submission accepted as valid;
+  next steps are the commons' own (independent re-check, literature comparison,
+  expert review). No action needed from us.
+- #2497/#2505 unchanged since 19.12; maintainer reply due by 21.12 20:17 MSK.
+
+### Wave 6 launched (2026-12-20 ~08:56 MSK, user request "запусти новую волну")
+
+- Machine idle at launch (no workers; 25.5 GB free). Wave 6 = wave_dual6.py,
+  21600 s (6 h, ends ~14:55 MSK), launcher pid 1744, 8 workers verified alive:
+  * 3 fresh skew @455 (s621/s622/s623, revert 300/600/200)
+  * 1 skew @455 seeded from own best 18667 (s624)
+  * 1 skew @493 seeded from own best 22430 (s625) + 1 fresh skew @493 (s626)
+  * 2 memory-capped PQ from own bests (p627 @455 from 18667, p628 @493 from 22430)
+- Baselines unchanged: 455 -> 18667 (best_455_p617.json), 493 -> 22430
+  (best_493_s615.json). Any improvement lands in results/best_<n>_<tag>.json;
+  after the wave, re-verify with labs_ils.energy_bits, rebuild submission and
+  check with check_win.py before deciding on an update post.
+
+### Wave 6 results + submission update (2026-12-21 ~00:10 MSK)
+
+- Wave 6 ran to completion (~14:55 MSK 2026-12-20). Outcome at 455: no improvement
+  (fresh s621-s623: 19683/20651/19979; seeded s624: 18683; PQ p627 tied 18667 but
+  did not beat it; baseline 18667 stands). Outcome at 493: NEW BEST **21510** from
+  fresh skew worker s626 (seed 626, finished 09:50 MSK), improving 22430 (s615).
+- Exact re-verification with labs_ils.energy_bits: s626 = 21510, p617 = 18667, p627 = 18667. Confirmed.
+- Submission rebuilt (455: 18667 from best_455_p617.json; 493: 21510 from
+  best_493_s626.json; 1025 bytes; sha256
+  0a12329daddf50ec6ed7dd15e336ca8d9e749cf83e42946ac9f36861267ed7b1).
+- REAL checker (check_win.py, submission dir): {"valid": true, "level": "A",
+  "milestone": "L0", "score": 15.498915, "best_length": 493}
+  (per-length: 15.150711 @455 unchanged; 15.498915 @493, F = 243049/43020 ~ 5.650).
+  Raw score up from 15.150711; reward points unchanged at 10 (L0 cap), but the 493
+  bound is a genuine improvement.
+- Materials refreshed: repo folder P19-labs-bernasconi (README, check_output.txt,
+  log.md, submission/sequences.json) + gist mirror + this log. Update comment posted
+  on #3463 with the new verdict and sha256.
+- #2497: maintainer human reply due by 2026-12-21 20:17 MSK; nothing to do until then.
