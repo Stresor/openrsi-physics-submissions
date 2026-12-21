@@ -414,3 +414,23 @@ New engine + two waves, all own search:
   new 455 bound.
 - Materials refreshed: repo folder P19-labs-bernasconi (README, check_output.txt,
   log.md, submission/sequences.json, code/wave_dual7.py) + gist mirror.
+
+### Final sync verification + title fix (2026-12-21 ~06:20 MSK)
+
+- Status check found wave-7 sync partially complete: repo push done (commit
+  4e312962, 03:02Z), gist refreshed (03:03Z, 25 files incl. wave_dual7.py),
+  "Update 2" comment posted (03:08Z) and issue body fully updated (result
+  paragraph, verdict JSON, sha256 47d611ac..., notes) - but the issue TITLE
+  still showed E=18667 @455.
+- Title updated to: n=455 (E=18387, F=207025/36774, full L0) and n=493
+  (E=21510, F=243049/43020, full L0).
+- Verified: repo submission/sequences.json sha256 = 47d611ac... (matches local
+  wave-7 build); gist file list complete; body checker-verdict JSON = wave-7
+  output (15.432189 @455, 15.498915 @493, overall 15.498915).
+- Awaiting attempt-3 automatic checker run on the wave-7 commit (the Update 2
+  comment is the trigger, same pattern as attempt 2 after the wave-6 update).
+  No local search workers running; machine idle. Nothing else pending on #3463.
+- #2497 (Problem 15): Stresor status comment 2026-12-20 21:19Z acked by intake;
+  maintainer human reply due within 3 days of that comment (by 2026-12-23
+  21:19Z). L3 bound posted and independently confirmed; L4 exploration closed
+  with a documented negative result. Nothing to do.
