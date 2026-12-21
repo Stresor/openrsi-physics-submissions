@@ -391,3 +391,26 @@ New engine + two waves, all own search:
 - Completed now: gist mirror refreshed (README.md, log.md, check_output.txt, sequences.json, + wave_dual6.py; gist updated 2026-12-20T21:28:51Z); #3463 body refreshed (Result paragraph, checker-verdict JSON = new 15.498915 output, Materials sha256 0a12329d..., Notes extended) and title updated to E=21510 @493; update comment posted (https://github.com/OpenRSI-Foundation/physics-commons/issues/3463#issuecomment-7894921580) asking for a re-check on the current commit. This addendum is appended to log.md and re-pushed to the repo folder and the gist mirror.
 - #2497 (Problem 15): issue body already migrated to the repo URL (Materials -> P15-pyrochlore-lb tree) at 2026-12-20T21:19:22Z, which should end the needs-info loop caused by the intake parser not reading gist URLs; awaiting automatic intake re-read. Maintainer reply already received 2026-12-19 (@DelicateNorman check in #2505); nothing pending.
 - Addendum-2 (2026-12-21 ~00:38 MSK): the two earlier "#2497 reply due by 21.12 20:17" lines were stale (the maintainer reply landed 2026-12-19 03:49 MSK); corrected inline. log.md re-pushed to the repo folder (the repo copy had been missing this addendum) and to the gist mirror; #3463 wave-6 update is now fully synchronized (repo + gist + issue title/body + update comment).
+
+### Wave 7 results + submission update (2026-12-21 ~05:55 MSK)
+
+- Wave 7 workers stopped early (~03:08 MSK; wave7_err.txt empty, no error output —
+  likely machine sleep or external factor). Final energies:
+  * 455: s632 **18387** (NEW BEST, F = 207025/36774 ~ 5.630), s631 20947,
+    s633 19147, s634 18683, p637 18667 (tie, no improvement).
+  * 493: s635 21510 (tie with best), s636 23358, p638 21510 (re-found).
+- Exact re-verification with labs_ils.energy_bits: s632 = 18387. Confirmed.
+- Submission rebuilt (455: 18387 from best_455_s632.json; 493: 21510 from
+  best_493_p638.json; 1025 bytes; sha256
+  47d611acfa231c09de46f6576529e92c818f54a22092f1b4bd09e47b7593ceb5).
+- REAL checker (check_win.py, submission dir): {"valid": true, "level": "A",
+  "milestone": "L0", "score": 15.498915, "best_length": 493}.
+  Per-length: 15.432189 @455 (was 15.150711) and 15.498915 @493; overall max
+  unchanged (493 dominates) — reward stays 10 pts (L0 cap), but both bounds
+  improved.
+- #3463: automatic checker re-ran on commit 8db137b3 (2026-12-20 23:17Z) and
+  confirmed 15.498915, but flagged that the issue body still shows the older
+  score. Issue body updated to the current numbers; comment posted with the
+  new 455 bound.
+- Materials refreshed: repo folder P19-labs-bernasconi (README, check_output.txt,
+  log.md, submission/sequences.json, code/wave_dual7.py) + gist mirror.
