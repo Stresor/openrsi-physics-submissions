@@ -415,22 +415,29 @@ New engine + two waves, all own search:
 - Materials refreshed: repo folder P19-labs-bernasconi (README, check_output.txt,
   log.md, submission/sequences.json, code/wave_dual7.py) + gist mirror.
 
-### Final sync verification + title fix (2026-12-21 ~06:20 MSK)
+### Wave 8 results + submission update (2026-12-21 ~17:40 MSK)
 
-- Status check found wave-7 sync partially complete: repo push done (commit
-  4e312962, 03:02Z), gist refreshed (03:03Z, 25 files incl. wave_dual7.py),
-  "Update 2" comment posted (03:08Z) and issue body fully updated (result
-  paragraph, verdict JSON, sha256 47d611ac..., notes) - but the issue TITLE
-  still showed E=18667 @455.
-- Title updated to: n=455 (E=18387, F=207025/36774, full L0) and n=493
-  (E=21510, F=243049/43020, full L0).
-- Verified: repo submission/sequences.json sha256 = 47d611ac... (matches local
-  wave-7 build); gist file list complete; body checker-verdict JSON = wave-7
-  output (15.432189 @455, 15.498915 @493, overall 15.498915).
-- Awaiting attempt-3 automatic checker run on the wave-7 commit (the Update 2
-  comment is the trigger, same pattern as attempt 2 after the wave-6 update).
-  No local search workers running; machine idle. Nothing else pending on #3463.
-- #2497 (Problem 15): Stresor status comment 2026-12-20 21:19Z acked by intake;
-  maintainer human reply due within 3 days of that comment (by 2026-12-23
-  21:19Z). L3 bound posted and independently confirmed; L4 exploration closed
-  with a documented negative result. Nothing to do.
+- Wave 8 (wave_dual8.py, launched 06:11 MSK, 21600 s; all 8 workers exited
+  rc=0, done ~12:11 MSK).
+- Outcome at 455: NO improvement. Fresh workers: s642 18987 (best fresh),
+  s643 19379, s644 19499, s641 19547; seeded s645 (from 18387) did not
+  improve (it=0). Baseline 18387 (best_455_s632.json) stands.
+- Outcome at 493: NEW BEST **21158** from fresh skew worker s647 (seed 647,
+  revert=600, init=random; recorded 06:39 MSK), improving 21510 (s635/p638).
+  F = 243049/42316 ~ 5.7437 (full L0). s646 refined 24422 -> 22510 (still
+  worse); seeded s648 (from 21510) did not improve.
+- Exact re-verification with labs_ils.energy_bits: s647 bits (len 493) = 21158.
+  Confirmed. (Note: earlier same-day status notes misread 21158 as worse than
+  21510; lower energy is better - 21158 IS an improvement.)
+- Submission rebuilt (455: 18387 from best_455_s632.json; 493: 21158 from
+  best_493_s647.json; 1025 bytes; sha256
+  2519c29611d6595b876834f22fa6dca0e5419bdf18560676832075cfd6b8b679).
+- REAL checker (check_win.py, submission dir): {"valid": true, "level": "A",
+  "milestone": "L0", "score": 15.812222, "best_length": 493}.
+  Per-length: 15.432189 @455 (unchanged) and 15.812222 @493 (was 15.498915)
+  - overall max up; reward stays 10 pts (L0 cap), but the 493 bound is a
+  genuine improvement.
+- #2497 (Problem 15): automatic checker ACCEPTED the L3 submission on commit
+  1a2532813ae8 (07:17 MSK): {"valid": true, "level": "A", "milestone": "L3",
+  "score": 30.7965}; labels now needs-review + checker-passed. Awaiting
+  independent re-check and expert review.
