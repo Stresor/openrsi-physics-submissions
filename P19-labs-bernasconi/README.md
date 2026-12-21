@@ -1,4 +1,4 @@
-# Problem 19 (labs-bernasconi) — solution materials
+﻿# Problem 19 (labs-bernasconi) — solution materials
 
 ## Result (a few lines)
 Own-search construction of valid ±1 (Low Autocorrelation Binary) sequences for two
@@ -7,16 +7,16 @@ target lengths of the Bernasconi model:
 | n | energy E | merit factor F = n²/2E | milestone | raw score |
 |---|---------:|-----------------------:|:---------:|----------:|
 | 455 | 18387 | 207025/36774 ≈ 5.630 | L0 (full, F≈5.5) | 15.432189 |
-| 493 | 21510 | 243049/43020 ≈ 5.650 | L0 | 15.498915 |
+| 493 | 21158 | 243049/42316 ≈ 5.744 | L0 | 15.812222 |
 
-Overall = max per length, best length 493, raw score **15.498915** → **10 reward points**
+Overall = max per length, best length 493, raw score **15.812222** → **10 reward points**
 (the full L0 cap; judge anchors map raw score linearly and cap L0 at 10).
 The 455 result improved four times on 2026-12-18/21: 20027 → 19375 (parameter-diverse
 ILS wave, seed 704) → 18683 (wave-5 skew-symmetric restricted-class ILS from a FRESH
 start, seed 602, ~60 min; crossed the full-L0 line E ≤ n²/11 = 18820, F ≥ 5.5) →
 **18667** (wave-5b memory-capped PQ best-first worker p617 seeded from 18683,
 finished 2026-12-18 22:40 MSK; a 90 s smoke had already hit 18667) → **18387** (wave-7 fresh skew worker s632, 2026-12-21 02:24 MSK). The 493 result
-improved 23526 → 23054 (wave-5 skew ILS, seed 604) → **22430** (wave-5b fresh skew worker s615, 2026-12-19 02:48 MSK) → **21510** (wave-6 fresh skew worker s626, 2026-12-20 09:50 MSK). See `log.md`.
+improved 23526 → 23054 (wave-5 skew ILS, seed 604) → **22430** (wave-5b fresh skew worker s615, 2026-12-19 02:48 MSK) → **21510** (wave-6 fresh skew worker s626, 2026-12-20 09:50 MSK) → **21158** (wave-8 fresh skew worker s647, 2026-12-21 06:39 MSK). See `log.md`.
 
 Exact checker verdict (valid): see `submission/check_output.txt`.
 
@@ -120,3 +120,4 @@ python code/labs_ils.py --length 455 --seed 1 --seconds 600 --outdir results --t
   - campaign drivers: `campaign.py`, `campaign2.py`, `campaign_lns.py`,
     `restart_lns.py`, `wave_full2.py`, `wave_vnd4.py`, `wave_dual5.py`,
     `wave_dual5b.py`, `wave_dual6.py`.
+
