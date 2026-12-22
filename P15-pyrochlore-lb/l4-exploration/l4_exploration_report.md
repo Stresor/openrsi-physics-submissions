@@ -60,6 +60,41 @@ n=21 - all data above was already collected; the raw output is in
   893) gives only a weak "not worse" guarantee under a compatible embedding -
   for crown+extension equality is attained, not a strict improvement.
 
+## Scope of the product argument: weight-shifting extensions
+
+The product-state argument above assumes the crown couplings stay at the crown's
+optimum. In that case the new bonds may carry any weight (their trial expectation
+vanishes because <S_crown> = 0), and the trial energy equals the crown energy.
+Extensions in which the covering identity moves weight between crown bonds and
+new bonds (the effective crown-pair couplings differ from the crown optimum) are
+NOT covered by the product argument alone.
+
+Such extensions are covered by the computational part of this search instead:
+
+1. The identity system A*c = rhs is solved over the FULL pair space (all C(n,2)
+   pairs, crown and new alike), so every feasible weight redistribution is in
+   scope; the 701 surviving shapes are exactly those with free directions on new
+   pairs.
+2. The first-order death test is a concavity argument over the full affine
+   feasible space F = {c : A_ext c = rhs}, not restricted to fixed crown
+   couplings. At the crown-plus-zeros point c*, if the crown subgradient were
+   orthogonal to ker(A_ext), c* would be the global max of lambda_min over F;
+   for all 701 shapes ||P_ker(g_ext)|| ~ 1.5 != 0, so this clean argument does
+   not close - which is why the direct probe was run.
+3. The direct ED probe (k1/k2/k3) scans lambda_min along feasible directions
+   u = P_ker(g_ext) of the full coupling space (which include crown-bond weight
+   shifts) and finds lambda_min decreasing for both signs of t.
+
+Honest scope: the probe checked the single principal raising direction per
+shape, not the full Kelley optimum over F (the GS degeneracy makes the
+subgradient non-unique). The rigorous statement is therefore: for the 701
+enumerated shapes no improvement was found by the death test where conclusive,
+nor by the direct probe along the principal feasible direction; the product
+argument additionally rules out all fixed-crown-coupling extensions analytically.
+A weight-shifting extension that improves the bound would have to exploit a
+direction outside the principal one - we have not ruled that out for all 701,
+only probed the top three.
+
 ## What this means for L4
 
 - The best bound of any crown extension equals the crown's own bound (-0.5496).
