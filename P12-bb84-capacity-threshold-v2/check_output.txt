@@ -1,0 +1,31 @@
+{
+  "valid": true,
+  "level": "A",
+  "milestone": "L2",
+  "score": 16.504391376464525,
+  "message": "positive coherent information certified; using built-in record ledger",
+  "records_version": "59241df312c0",
+  "channels": {
+    "bb84": {
+      "q": "1012327/8192969",
+      "gain_over_record": "301514183893/81929690000000",
+      "n": 64,
+      "rank_bound": 2,
+      "ic_lower": "0.000000000005287",
+      "ic_upper": "0.000000000049315",
+      "seconds": 35.062,
+      "route": "interval"
+    },
+    "2pauli": {
+      "q": "1040113/8485306",
+      "gain_over_record": "27463854001/8485306000000",
+      "n": 64,
+      "rank_bound": 2,
+      "ic_lower": "0.000000000004235",
+      "ic_upper": "0.000000000049855",
+      "seconds": 26.984,
+      "route": "interval"
+    }
+  },
+  "exact_score": "1818135005323774925957860/110160681715077293335893"
+}
