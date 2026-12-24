@@ -1,0 +1,55 @@
+{
+  "margin": 3e-11,
+  "results": [
+    {
+      "channel": "bb84",
+      "file": "bb84_B26_full.npy",
+      "q_stop": 0.1235605,
+      "margin": 3e-11,
+      "q_margin": 0.12356045775347793,
+      "q_zero": 0.12356052603878928,
+      "q_frac": "1012327/8192969",
+      "q_frac_float": 0.1235604577534713,
+      "ic_at_frac": 2.999814681074208e-11,
+      "above_record": 2.075347130259253e-08
+    },
+    {
+      "channel": "2pauli",
+      "file": "2pauli_B03_full.npy",
+      "q_stop": 0.1225781,
+      "margin": 3e-11,
+      "q_margin": 0.12257813684043681,
+      "q_zero": 0.1225781872401169,
+      "q_frac": "1040113/8485306",
+      "q_frac_float": 0.12257813684032137,
+      "ic_at_frac": 3.000007283176207e-11,
+      "above_record": 1.1840321376133112e-08
+    }
+  ],
+  "best": {
+    "bb84": {
+      "channel": "bb84",
+      "file": "bb84_B26_full.npy",
+      "q_stop": 0.1235605,
+      "margin": 3e-11,
+      "q_margin": 0.12356045775347793,
+      "q_zero": 0.12356052603878928,
+      "q_frac": "1012327/8192969",
+      "q_frac_float": 0.1235604577534713,
+      "ic_at_frac": 2.999814681074208e-11,
+      "above_record": 2.075347130259253e-08
+    },
+    "2pauli": {
+      "channel": "2pauli",
+      "file": "2pauli_B03_full.npy",
+      "q_stop": 0.1225781,
+      "margin": 3e-11,
+      "q_margin": 0.12257813684043681,
+      "q_zero": 0.1225781872401169,
+      "q_frac": "1040113/8485306",
+      "q_frac_float": 0.12257813684032137,
+      "ic_at_frac": 3.000007283176207e-11,
+      "above_record": 1.1840321376133112e-08
+    }
+  }
+}
