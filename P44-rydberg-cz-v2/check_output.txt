@@ -1,0 +1,27 @@
+Problem 44 (rydberg-robust-cz) — official checker output
+Checker: tests/check.py from the task package, run unmodified via a Windows
+shim that maps POSIX-only os.open flags (run_check.py). Python 3.12.
+
+=== Final submission: submission/pulse.json (2048 segments, scale Q = 10^15) ===
+sha256: 7d9926443883375e6c8d483f8d85f05f4115418580201b0f9d90ee392d0f033f
+duration_exact = 873948139373/61035156250 = 14.318766315487233
+
+Record line #90 (accepted 2026-12-03): 6991585125379/488281250000 = 14.318766336776192
+Gain: 10395/488281250000 ≈ 2.1289e-08  (exact rational difference; both sides
+put on denominator 488281250000: 6991585114984 vs 6991585125379)
+
+{"derivative_norm_upper": 9.485724220814676e-09, "duration_exact": "873948139373/61035156250", "elapsed_seconds": 16.469, "enclosure_width": 6.105843051861437e-56, "infidelity_upper": 5.000993576350349e-30, "level": "A", "message": "interval-certified at both resolutions; using built-in records (table not present)", "milestone": "L2", "records_version": "f005d689ee90", "score": 30.0, "segments": 2048, "state_error2_upper": 8.050275139244585e-30, "substeps": [2048, 4096], "valid": true}
+
+Tolerances (checker passes()): state2 <= 1e-10, derivative norm^2 <= 1e-16,
+infidelity <= 1.6e-9 (numerator <= 16e-10 * S^2), enclosure width <= 1e-12/S.
+All four upper bounds pass and the verdict is interval-certified at both
+resolutions (substeps [2048, 4096]). The tightest bound is the derivative
+block: derivative_norm_upper = 9.4857e-9 = 94.9% of the 1e-8 tolerance —
+the campaign screened probes at a 0.9x tolerance margin and let the official
+interval checker make the final call. state_error2, infidelity and enclosure
+pass by more than 20 orders of magnitude.
+
+Consistency with #90's proofs: T = 14.318766315487233 lies strictly inside
+(14.316, 14.318766336776192], the bracket from #90's Theorem 2 (T_min,tol
+> 14.316 interval-proven); #90's L3 (T < 14.315) and L4 (T <= 13.50)
+impossibility theorems are unchanged.
