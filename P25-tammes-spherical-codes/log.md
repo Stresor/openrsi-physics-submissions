@@ -105,3 +105,14 @@ or references; the record ledger comes from the task statement only.
 - Submission rebuilt: score 13.9859 -> 14.7004, three record matches
   (N=72, 100, 150). New sha256
   bc5108f35d336d1eeb35dcfee5abdf460f13a8b8d51cbe21ce3ee70a937065cd.
+## Outcome (2026-12-25)
+
+- Intake decision: not-accepted - result already known (accepted submission #838
+  covers all ten sizes; our configs agree with it to 1e-12 at N=72/100/150 and are
+  worse on the other seven). Listing requires beating the Cohn-table record at some
+  size or a certified-optimality proof; not achievable with the current pipeline
+  (ILS plateau 4e-5 to 2e-4 above record on the six non-matching sizes).
+- Closing comment posted in #6077: we accept the decision, position the work as an
+  independent from-scratch verification of #838, and pause the campaign.
+- Wave-3 streams O (N=218) and P (N=400) were allowed to finish naturally; their
+  polish improved 218 to gap 1.231e-4 and 400 to 2.317e-4 (no record beats).
