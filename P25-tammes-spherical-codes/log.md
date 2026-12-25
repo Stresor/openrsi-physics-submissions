@@ -85,3 +85,23 @@ or references; the record ledger comes from the task statement only.
   memory pressure; the same error appeared non-fatally in the N=250 and
   N=218 logs. Runs completed and results were saved.
 - No record was beaten; this is an honest partial (L0) construction.
+## Wave 2 - fine-tune (2026-12-25)
+
+- Four detached streams (K-N) launched via WMI at 07:01 local: N=100 (seed 30101),
+  N=130 (35101), N=161->218 (41101/46101), N=250->400 (51101/56101), smaller
+  perturbations sigma 0.03-0.04, more relocation hops, fresh seeds.
+- ILS itself improved no instance (all 300/250/200/150 rounds finished at the
+  start value - the wave-1 optima are deep local optima for the perturbation
+  operator used).
+- The CPU L-BFGS-B polish phase (topk 6) improved every start:
+  - N=100: 0.9333851371127 -> 0.9333851289028 = RECORD MATCH (gain +2.36e-13).
+  - N=130: -> 0.9482666864580 (gap 3.77e-7, was 3.88e-7).
+  - N=161: -> 0.9582519218667 (gap 1.247e-4, was 1.250e-4).
+  - N=250: -> 0.9729969829043 (gap 1.943e-4, was 1.946e-4).
+- The machine hard-froze at ~08:36 local (Event 6008), killing the streams
+  before the N=218/N=400 legs and before the engine could copy the polished
+  configs into the result .npy files; the polished configs survived in the
+  `<out>_deep.npy` files and were recovered into the submission.
+- Submission rebuilt: score 13.9859 -> 14.7004, three record matches
+  (N=72, 100, 150). New sha256
+  bc5108f35d336d1eeb35dcfee5abdf460f13a8b8d51cbe21ce3ee70a937065cd.
