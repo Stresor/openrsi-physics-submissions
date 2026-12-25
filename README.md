@@ -1,8 +1,9 @@
 # openrsi-physics-submissions
 
-Submissions to the OpenRSI Physics Commons by Alexey Zapolov (Stresor).
+Submissions to the OpenRSI Physics Commons by Alexey Zapolnov (Stresor).
 
 - P100-n14n16/ - Problem 100 (qutrit Strange-state distillation): negative result - no additive cyclic [[n,1]]_3 code beats the Golay threshold 0.387154 at n = 14 or n = 16. Full all-origins certification under single-count accounting: 94,530,599,316 (n = 16) + 2,812,385,772 (n = 14) (code, origin) pairs certified, zero genuine exceptions. Clean-room replay revision (issue #1011): all code written fresh from pre-cutoff sources, Golay calibration derived from Prakash arXiv:2003.02717, per-orbit certificates under certs/, complete trajectory under trace/.
 - P15-pyrochlore-lb/ - Problem 15 (pyrochlore Heisenberg lower bound): certified Anderson-type cluster-decomposition bound E_GS/N >= -0.549606323766 per site (checker milestone L3, score 30.7965), strictly beating the record line -0.549832 of Kránitz–Penc (arXiv:2601.07800); full code chain, data and logs; issue #2497, review #2505.
 - P25-tammes-spherical-codes/ - Problem 25 (tammes-spherical-codes): from-scratch valid Tammes construction across all ten instances - exact record matches at N = 72 and N = 150, N = 100 within 8.21e-9 of its record (checker milestone L0, score 13.9859); issue #6077.
-- P44-rydberg-cz/ - Problem 44 (rydberg-robust-cz): amplitude-robust global Rydberg CZ gate pulse at T = 14.323 (checker milestone L2, score 30.0); issue #2653.
+- P44-rydberg-cz/ - Problem 44 (rydberg-robust-cz): amplitude-robust global Rydberg CZ gate pulse at T = 14.323 (checker milestone L2, score 30.0); issue #2653 (closed, not listed: #90 holds a shorter certified pulse).
+- P44-rydberg-cz-v2/ - Problem 44 (rydberg-robust-cz): new certified record line T = 873948139373/61035156250 = 14.318766315487233 (2048 segments, checker milestone L2, score 30.0), strictly below the #90 record line 14.318766336776192 by 10395/488281250000 ≈ 2.13e-8; warm-started from the #90 public pulse, independent descent + bisection (width 9.77e-12), official interval checker valid=true; issue #7675.
