@@ -6,17 +6,18 @@ scratch (no published coordinates, tables, leaderboards or author code were
 used as seeds).
 
 Checker verdict (official unmodified `tests/check.py` from the task package,
-run against `submission/`): valid, milestone L0, score 13.9859 — full output
+run against `submission/`): valid, milestone L0, score 14.7004 — full output
 in `check_output.txt`.
 
-- N=72 and N=150: exact matches with the listed records (30 points each).
-- N=100: within 8.21e-9 of the record (closest instance to a record).
-- All other instances are below their records by 4.6e-5 .. 2.3e-4.
+- N=72, N=100 and N=150: exact matches with the listed records (30 points
+  each); N=100 was added by the wave-2 CPU polish on 2026-12-25
+  (gain +2.36e-13 vs the record).
+- All other instances are below their records by 3.8e-7 .. 2.3e-4.
 
 ## Contents
 
 - `submission/tammes.json` — the submission (sha256
-  44bbf43d7e2e6fa72bb0b4004546c42537feea463106af9825a2413b25970bad).
+  bc5108f35d336d1eeb35dcfee5abdf460f13a8b8d51cbe21ce3ee70a937065cd).
 - `check_output.txt` — per-instance checker output + final JSON verdict.
 - `log.md` — timestamped campaign log (what was tried, what failed, results).
 - `code/` — all search engines and drivers used, written from scratch:
@@ -32,6 +33,9 @@ in `check_output.txt`.
   - `run_streamG.cmd` .. `run_streamJ.cmd` — the final detached stream
     drivers (launched via WMI `Win32_Process Create` so they survive shell
     shutdown).
+  - `run_streamK.cmd` .. `run_streamN.cmd` — wave-2 fine-tune drivers
+    (sigma 0.03–0.04, seeds +20000) whose CPU polish produced the N=100
+    record match.
 
 ## Reproduction
 
