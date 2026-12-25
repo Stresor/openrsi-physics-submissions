@@ -1,0 +1,118 @@
+[12-23 19:45:13] SMOKE campaign90 start: #90 pulse N=2048 T=6991585125379/488281250000 = 14.318766336776193 (float64 re-verified, official verdict valid:true score 30)
+[12-23 19:45:13] SMOKE sweep: probing T = T_REC - 1/1000000 = 14.318765336776192
+[12-23 19:45:13] SMOKE     probe T=14.318765336776192 J=3.210e-13 good=False ok=False spread=1.00 (1s)
+[12-23 19:45:14] SMOKE     probe T=14.318765336776192 J=2.552e-05 good=False ok=False spread=1.42 (1s)
+[12-23 19:45:14] SMOKE     probe T=14.318765336776192 J=1.466e-05 good=False ok=False spread=1.48 (1s)
+[12-23 19:45:14] SMOKE sweep: INFEASIBLE at T=14.318765336776192 (3 runs) — bracket opened
+[12-23 19:45:14] SMOKE SMOKE: skipping certification (0 winners collected)
+[12-23 19:54:49] campaign90 start: #90 pulse N=2048 T=6991585125379/488281250000 = 14.318766336776193 (float64 re-verified, official verdict valid:true score 30)
+[12-23 19:54:49] sweep: probing T = T_REC - 1/1000000 = 14.318765336776192
+[12-23 19:54:53]     probe T=14.318765336776192 J=2.760e-13 good=False ok=False spread=1.00 (4s)
+[12-23 19:55:41]     probe T=14.318765336776192 J=3.321e-13 good=False ok=False spread=1.42 (48s)
+[12-23 19:58:27]     probe T=14.318765336776192 J=3.714e-13 good=False ok=False spread=1.48 (166s)
+[12-23 19:58:27] sweep: INFEASIBLE at T=14.318765336776192 (3 runs) — bracket opened
+[12-23 19:58:27] bisect: bracket (14.318765336776192, 14.318766336776193]
+[12-23 19:58:27] bisect: done — fold in (14.318765336776192, 14.318766336776193], width -1.00e-06
+[12-23 19:58:27] NO winner below the record — fold is at/above T_REC-1e-6
+[12-24 00:34:36] SMOKE campaign90 start: #90 pulse N=2048 T=6991585125379/488281250000 = 14.318766336776193 (float64 re-verified, official verdict valid:true score 30)
+[12-24 00:34:36] SMOKE sanity: record pulse good=True state=9.82e-27 deriv=4.92e-26 fid=7.46e-14 (margin targets 9.0e-11/9.0e-17/9.0e-11)
+[12-24 00:34:36] SMOKE sweep: probing T = T_REC - 1/1000000000 = 14.318766335776193
+[12-24 00:34:37] SMOKE     probe T=14.318766335776193 J=5.819e-03 good=True marg=True state=5.27e-27 deriv=1.98e-19 fid=6.71e-14 ok=True spread=1.00 (1s)
+[12-24 00:34:37] SMOKE sweep: *** FEASIBLE T=14.318766335776193 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T223730723996503.15625000000000_N2048.npz ***
+[12-24 00:34:37] SMOKE sweep: probing T = T_REC - 3/1000000000 = 14.318766333776193
+[12-24 00:34:39] SMOKE     probe T=14.318766333776193 J=5.240e-02 good=True marg=True state=1.31e-26 deriv=1.79e-18 fid=0.00e+00 ok=True spread=1.00 (1s)
+[12-24 00:34:39] SMOKE sweep: *** FEASIBLE T=14.318766333776193 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T223730723965253.15625000000000_N2048.npz ***
+[12-24 00:34:39] SMOKE sweep: probing T = T_REC - 3/500000000 = 14.318766330776192
+[12-24 00:34:40] SMOKE     probe T=14.318766330776192 J=2.096e-01 good=True marg=True state=9.00e-27 deriv=7.15e-18 fid=0.00e+00 ok=True spread=1.00 (1s)
+[12-24 00:34:40] SMOKE sweep: *** FEASIBLE T=14.318766330776192 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T111865361959189.7812500000000_N2048.npz ***
+[12-24 00:34:40] SMOKE sweep: probing T = T_REC - 1/100000000 = 14.318766326776192
+[12-24 00:34:41] SMOKE     probe T=14.318766326776192 J=5.824e-01 good=True marg=True state=5.58e-27 deriv=1.99e-17 fid=7.68e-14 ok=True spread=1.00 (1s)
+[12-24 00:34:41] SMOKE sweep: *** FEASIBLE T=14.318766326776192 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T111865361927939.7812500000000_N2048.npz ***
+[12-24 00:34:41] SMOKE sweep: probing T = T_REC - 3/200000000 = 14.318766321776192
+[12-24 00:34:43] SMOKE     probe T=14.318766321776192 J=1.310e+00 good=True marg=True state=3.99e-27 deriv=4.47e-17 fid=0.00e+00 ok=True spread=1.00 (1s)
+[12-24 00:34:43] SMOKE sweep: *** FEASIBLE T=14.318766321776192 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T223730723777753.15625000000000_N2048.npz ***
+[12-24 00:34:43] SMOKE sweep: probing T = T_REC - 1/50000000 = 14.318766316776191
+[12-24 00:34:44] SMOKE     probe T=14.318766316776191 J=2.330e+00 good=True marg=True state=1.99e-27 deriv=7.94e-17 fid=2.62e-14 ok=True spread=1.00 (1s)
+[12-24 00:34:44] SMOKE sweep: *** FEASIBLE T=14.318766316776191 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T55932680924907.3906250000000_N2048.npz ***
+[12-24 00:34:44] SMOKE sweep: probing T = T_REC - 1/40000000 = 14.318766311776193
+[12-24 00:34:45] SMOKE     probe T=14.318766311776193 J=3.640e+00 good=False marg=False state=7.01e-27 deriv=1.24e-16 fid=0.00e+00 ok=False spread=1.00 (1s)
+[12-24 00:34:46] SMOKE     probe T=14.318766311776193 J=2.912e+11 good=False marg=False state=1.23e-05 deriv=1.85e-05 fid=6.67e-06 ok=False spread=1.42 (1s)
+[12-24 00:34:46] SMOKE     probe T=14.318766311776193 J=1.681e+11 good=False marg=False state=3.15e-06 deriv=9.73e-06 fid=2.03e-06 ok=False spread=1.48 (1s)
+[12-24 00:34:46] SMOKE sweep: INFEASIBLE at T=14.318766311776193 (3 runs) — bracket opened
+[12-24 00:34:46] SMOKE SMOKE: skipping certification (6 winners collected)
+[12-24 00:37:33] campaign90 start: #90 pulse N=2048 T=6991585125379/488281250000 = 14.318766336776193 (float64 re-verified, official verdict valid:true score 30)
+[12-24 00:37:33] sanity: record pulse good=True state=9.82e-27 deriv=4.92e-26 fid=7.46e-14 (margin targets 9.0e-11/9.0e-17/9.0e-11)
+[12-24 00:37:33] sweep: probing T = T_REC - 1/1000000000 = 14.318766335776193
+[12-24 00:37:35]     probe T=14.318766335776193 J=5.819e-03 good=True marg=True state=5.27e-27 deriv=1.98e-19 fid=6.71e-14 ok=True spread=1.00 (2s)
+[12-24 00:37:35] sweep: *** FEASIBLE T=14.318766335776193 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T223730723996503.15625000000000_N2048.npz ***
+[12-24 00:37:35] sweep: probing T = T_REC - 3/1000000000 = 14.318766333776193
+[12-24 00:37:37]     probe T=14.318766333776193 J=5.240e-02 good=True marg=True state=1.31e-26 deriv=1.79e-18 fid=0.00e+00 ok=True spread=1.00 (1s)
+[12-24 00:37:37] sweep: *** FEASIBLE T=14.318766333776193 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T223730723965253.15625000000000_N2048.npz ***
+[12-24 00:37:37] sweep: probing T = T_REC - 3/500000000 = 14.318766330776192
+[12-24 00:37:38]     probe T=14.318766330776192 J=2.096e-01 good=True marg=True state=9.00e-27 deriv=7.15e-18 fid=0.00e+00 ok=True spread=1.00 (1s)
+[12-24 00:37:38] sweep: *** FEASIBLE T=14.318766330776192 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T111865361959189.7812500000000_N2048.npz ***
+[12-24 00:37:38] sweep: probing T = T_REC - 1/100000000 = 14.318766326776192
+[12-24 00:37:39]     probe T=14.318766326776192 J=5.824e-01 good=True marg=True state=5.58e-27 deriv=1.99e-17 fid=7.68e-14 ok=True spread=1.00 (1s)
+[12-24 00:37:39] sweep: *** FEASIBLE T=14.318766326776192 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T111865361927939.7812500000000_N2048.npz ***
+[12-24 00:37:39] sweep: probing T = T_REC - 3/200000000 = 14.318766321776192
+[12-24 00:37:40]     probe T=14.318766321776192 J=1.310e+00 good=True marg=True state=3.99e-27 deriv=4.47e-17 fid=0.00e+00 ok=True spread=1.00 (1s)
+[12-24 00:37:40] sweep: *** FEASIBLE T=14.318766321776192 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T223730723777753.15625000000000_N2048.npz ***
+[12-24 00:37:40] sweep: probing T = T_REC - 1/50000000 = 14.318766316776191
+[12-24 00:37:42]     probe T=14.318766316776191 J=2.330e+00 good=True marg=True state=1.99e-27 deriv=7.94e-17 fid=2.62e-14 ok=True spread=1.00 (1s)
+[12-24 00:37:42] sweep: *** FEASIBLE T=14.318766316776191 < record -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_sweep_T55932680924907.3906250000000_N2048.npz ***
+[12-24 00:37:42] sweep: probing T = T_REC - 1/40000000 = 14.318766311776193
+[12-24 00:37:43]     probe T=14.318766311776193 J=3.640e+00 good=False marg=False state=7.01e-27 deriv=1.24e-16 fid=0.00e+00 ok=False spread=1.00 (1s)
+[12-24 00:38:35]     probe T=14.318766311776193 J=7.616e+07 good=False marg=False state=1.67e-06 deriv=6.08e-11 fid=8.64e-07 ok=False spread=1.42 (52s)
+[12-24 00:39:04]     probe T=14.318766311776193 J=8.440e+07 good=False marg=False state=1.81e-06 deriv=1.37e-10 fid=9.04e-07 ok=False spread=1.48 (30s)
+[12-24 00:39:04] sweep: INFEASIBLE at T=14.318766311776193 (3 runs) — bracket opened
+[12-24 00:39:04] bisect: bracket (14.318766311776193, 14.318766316776191]
+[12-24 00:39:04] bisect: probe 1: T=14.318766314276193
+[12-24 00:39:06]     probe T=14.318766314276193 J=2.948e+00 good=False marg=False state=8.88e-27 deriv=1.01e-16 fid=1.14e-13 ok=False spread=1.00 (1s)
+[12-24 00:39:28]     probe T=14.318766314276193 J=9.532e+07 good=False marg=False state=1.63e-06 deriv=7.40e-10 fid=8.66e-07 ok=False spread=1.42 (22s)
+[12-24 00:39:54]     probe T=14.318766314276193 J=8.217e+07 good=False marg=False state=1.75e-06 deriv=7.80e-11 fid=9.00e-07 ok=False spread=1.48 (25s)
+[12-24 00:39:54] bisect: infeasible
+[12-24 00:39:54] bisect: probe 2: T=14.318766315526192
+[12-24 00:39:55]     probe T=14.318766315526192 J=2.630e+00 good=True marg=True state=2.80e-27 deriv=8.96e-17 fid=0.00e+00 ok=True spread=1.00 (1s)
+[12-24 00:39:55] bisect: feasible -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_bisect_T894922894720387.62500000000000_N2048.npz
+[12-24 00:39:55] bisect: probe 3: T=14.318766314901191
+[12-24 00:39:56]     probe T=14.318766314901191 J=2.787e+00 good=True marg=False state=7.79e-27 deriv=9.50e-17 fid=0.00e+00 ok=False spread=1.00 (1s)
+[12-24 00:40:25]     probe T=14.318766314901191 J=8.580e+07 good=False marg=False state=1.83e-06 deriv=1.01e-10 fid=9.17e-07 ok=False spread=1.42 (28s)
+[12-24 00:40:40]     probe T=14.318766314901191 J=4.553e+07 good=False marg=False state=5.85e-07 deriv=1.41e-09 fid=3.64e-07 ok=False spread=1.48 (15s)
+[12-24 00:40:40] bisect: infeasible
+[12-24 00:40:40] bisect: probe 4: T=14.318766315213692
+[12-24 00:40:41]     probe T=14.318766315213692 J=2.708e+00 good=True marg=False state=2.16e-27 deriv=9.23e-17 fid=3.06e-14 ok=False spread=1.00 (1s)
+[12-24 00:41:02]     probe T=14.318766315213692 J=6.874e+07 good=False marg=False state=1.41e-06 deriv=7.77e-11 fid=8.17e-07 ok=False spread=1.42 (21s)
+[12-24 00:42:07]     probe T=14.318766315213692 J=6.624e+07 good=False marg=False state=1.55e-06 deriv=1.12e-10 fid=7.94e-07 ok=False spread=1.48 (65s)
+[12-24 00:42:07] bisect: infeasible
+[12-24 00:42:07] bisect: probe 5: T=14.318766315369942
+[12-24 00:42:08]     probe T=14.318766315369942 J=2.669e+00 good=True marg=False state=5.37e-28 deriv=9.10e-17 fid=1.18e-14 ok=False spread=1.00 (1s)
+[12-24 00:42:25]     probe T=14.318766315369942 J=1.006e+08 good=False marg=False state=1.35e-06 deriv=2.00e-09 fid=7.13e-07 ok=False spread=1.42 (16s)
+[12-24 00:42:46]     probe T=14.318766315369942 J=7.383e+07 good=False marg=False state=1.66e-06 deriv=1.89e-10 fid=8.37e-07 ok=False spread=1.48 (21s)
+[12-24 00:42:46] bisect: infeasible
+[12-24 00:42:46] bisect: probe 6: T=14.318766315448068
+[12-24 00:42:47]     probe T=14.318766315448068 J=2.649e+00 good=True marg=False state=8.75e-27 deriv=9.03e-17 fid=1.10e-13 ok=False spread=1.00 (1s)
+[12-24 00:43:04]     probe T=14.318766315448068 J=6.812e+07 good=False marg=False state=9.14e-07 deriv=1.69e-09 fid=5.30e-07 ok=False spread=1.42 (17s)
+[12-24 00:44:01]     probe T=14.318766315448068 J=7.328e+07 good=False marg=False state=1.67e-06 deriv=1.81e-10 fid=8.34e-07 ok=False spread=1.48 (57s)
+[12-24 00:44:01] bisect: infeasible
+[12-24 00:44:01] bisect: probe 7: T=14.318766315487130
+[12-24 00:44:03]     probe T=14.31876631548713 J=2.640e+00 good=True marg=True state=3.27e-27 deriv=9.00e-17 fid=5.17e-14 ok=True spread=1.00 (1s)
+[12-24 00:44:03] bisect: feasible -> C:\Users\Alex\Documents\Strata\Workspace\pc44\opt\winners90\win_bisect_T28637532630974259.2000000000000000_N2048.npz
+[12-24 00:44:03] bisect: probe 8: T=14.318766315467599
+[12-24 00:44:04]     probe T=14.318766315467599 J=2.644e+00 good=True marg=False state=3.58e-27 deriv=9.01e-17 fid=5.13e-14 ok=False spread=1.00 (1s)
+[12-24 00:44:32]     probe T=14.318766315467599 J=5.467e+07 good=False marg=False state=1.04e-06 deriv=7.59e-10 fid=6.28e-07 ok=False spread=1.42 (28s)
+[12-24 00:44:52]     probe T=14.318766315467599 J=6.473e+07 good=False marg=False state=1.38e-06 deriv=6.20e-10 fid=6.91e-07 ok=False spread=1.48 (20s)
+[12-24 00:44:52] bisect: infeasible
+[12-24 00:44:52] bisect: probe 9: T=14.318766315477363
+[12-24 00:44:53]     probe T=14.318766315477363 J=2.642e+00 good=True marg=False state=7.17e-27 deriv=9.01e-17 fid=8.28e-14 ok=False spread=1.00 (1s)
+[12-24 00:52:58] certify90: 8 winners; smallest T=14.318766315487130 (record=14.318766336776193)
+[12-24 00:52:58] certify90 #0: win_bisect_T28637532630974259.2000000000000000_N2048.npz -> T_q=873948139373/61035156250=14.318766315487233
+[12-24 00:53:16] certify90 #0: valid=True milestone=L2 score=30.0 segments=2048 state_err2=8.050275139244585e-30 deriv_norm=9.485724220814676e-09 infid=5.000993576350349e-30
+[12-24 00:53:16] *** NEW RECORD CERTIFIED: T = 873948139373/61035156250 = 14.318766315487233 < 6991585125379/488281250000 ***
+[12-24 03:00:45] resume90: state after probe 8: bracket (14.318766315467599, 14.318766315487130] width 1.953e-11
+[12-24 03:00:45] resume90: probe 9: T=14.318766315477363
+[12-24 03:00:46]     probe T=14.318766315477363 J=2.642e+00 good=True marg=False state=7.17e-27 deriv=9.01e-17 fid=8.28e-14 ok=False spread=1.00 (1s)
+[12-24 03:01:21]     probe T=14.318766315477363 J=7.557e+07 good=False marg=False state=1.66e-06 deriv=9.31e-11 fid=8.57e-07 ok=False spread=1.42 (35s)
+[12-24 03:01:40]     probe T=14.318766315477363 J=4.106e+07 good=False marg=False state=1.18e-06 deriv=2.12e-10 fid=5.96e-07 ok=False spread=1.48 (20s)
+[12-24 03:01:40] resume90: infeasible (confirmed)
+[12-24 03:01:40] resume90: bracket (14.318766315477363, 14.318766315487130] width 9.766e-12 — CONVERGED (<1e-11)
+[12-24 03:01:40] resume90: probe 7 (T=14.318766315487130) confirmed optimal certifiable pulse; certified record stands
